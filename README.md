@@ -1,8 +1,12 @@
 # Open Grimm
 
-An independent open-source replication of the multiagent workflow Patrick McKenzie described in [Multiagent coding is the future](https://www.kalzumeus.com/2026/11/25/multiagent-coding-is-the-future/). Situational Awareness built the original Grimm. This project has no affiliation with the firm and uses none of its internal code, prompts, infrastructure or data.
+Open Grimm runs teams of Codex agents in a shared Harbor sandbox. Follow messages on a live graph, zoom in on an agent to inspect its work, send guidance, or replay the whole run.
 
-Give a team a coding task in one shared devbox. Follow the work as a graph, open a conversation, steer an active agent and replay the result. Codex app-server handles inference. Harbor runs the agents’ shell commands. The web app replaces the article’s tmux interface.
+**[Download the interactive replay](https://github.com/HP2706/open-grimm/releases/download/v0.1.0/open-grimm.html)** · [90-second video](https://github.com/HP2706/open-grimm/releases/download/v0.1.0/open-grimm.mp4) · [Run logs](https://github.com/HP2706/open-grimm/releases/download/v0.1.0/open-grimm-logs.zip) · [Results](docs/validation.md)
+
+Open the downloaded HTML file in a browser to explore five recorded tasks with ten GPT 6.2 Sol agents each. The replay works offline and makes no model calls.
+
+This is an independent open-source replication of Situational Awareness’s Grimm workflow, described by Patrick McKenzie in [Multiagent coding is the future](https://www.kalzumeus.com/2026/11/25/multiagent-coding-is-the-future/). The project has no affiliation with the firm and uses none of its internal code, prompts, infrastructure or data.
 
 ![Open Grimm displaying the ten-agent quick fix routing run](docs/graph.png)
 
