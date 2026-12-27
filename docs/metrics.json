@@ -1,0 +1,109 @@
+[
+  {
+    "id": "og-f08ae31d4800",
+    "task": "CI shard balancing",
+    "ms": 61525,
+    "overlapMs": 7910,
+    "agents": 10,
+    "deliveries": 14,
+    "calls": 16,
+    "checks": 4,
+    "files": [
+      "solve.py",
+      "a.py",
+      "b.py",
+      "c.py",
+      "test_c.py"
+    ],
+    "inputTokens": 623172,
+    "cachedInputTokens": 501040,
+    "outputTokens": 3954
+  },
+  {
+    "id": "og-0ca8670a7ef1",
+    "task": "Ticker disambiguation",
+    "ms": 62104,
+    "overlapMs": 7995,
+    "agents": 10,
+    "deliveries": 14,
+    "calls": 20,
+    "checks": 4,
+    "files": [
+      "solve.py",
+      "a.py",
+      "b.py",
+      "c.py",
+      "test_a.py",
+      "test_c.py"
+    ],
+    "inputTokens": 677144,
+    "cachedInputTokens": 578406,
+    "outputTokens": 3737
+  },
+  {
+    "id": "og-0e91ca2e5b54",
+    "task": "Quick fix routing",
+    "ms": 53484,
+    "overlapMs": 9757,
+    "agents": 10,
+    "deliveries": 15,
+    "calls": 14,
+    "checks": 4,
+    "files": [
+      "solve.py",
+      "a.py",
+      "b.py",
+      "c.py",
+      "test_a.py",
+      "test_b.py",
+      "test_c.py"
+    ],
+    "inputTokens": 585604,
+    "cachedInputTokens": 474654,
+    "outputTokens": 3210
+  },
+  {
+    "id": "og-4fe326032dad",
+    "task": "Deploy latency",
+    "ms": 52577,
+    "overlapMs": 8506,
+    "agents": 10,
+    "deliveries": 15,
+    "calls": 16,
+    "checks": 4,
+    "files": [
+      "solve.py",
+      "a.py",
+      "b.py",
+      "c.py",
+      "test_a.py",
+      "test_b.py",
+      "test_c.py"
+    ],
+    "inputTokens": 928396,
+    "cachedInputTokens": 732692,
+    "outputTokens": 3958
+  },
+  {
+    "id": "og-7003814306a4",
+    "task": "Custody reconciliation",
+    "ms": 58238,
+    "overlapMs": 7250,
+    "agents": 10,
+    "deliveries": 15,
+    "calls": 17,
+    "checks": 4,
+    "files": [
+      "solve.py",
+      "a.py",
+      "b.py",
+      "c.py",
+      "test_a.py",
+      "test_b.py",
+      "test_c.py"
+    ],
+    "inputTokens": 645581,
+    "cachedInputTokens": 533313,
+    "outputTokens": 3466
+  }
+]
